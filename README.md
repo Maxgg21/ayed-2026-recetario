@@ -5,12 +5,12 @@ Repositorio del grupo. Partir de este esqueleto. No borrar la estructura de `src
 ## Integrantes
 
 | Nombre | Mail | GitHub |
-| --- | --- | --- |
-|  |  |  |
+|  Franco Tomas Brizuela | francobrizuela03@gmail.com | FranBrizu |
+| Lionel Maximiliano Gegena  | lionel.gegena@gmail.com | Maxgg21 |
 |  |  |  |
 |  |  |  |
 
-**Tema elegido:** Pokédex / Recetario / Biblioteca musical (dejar uno)
+**Tema elegido:** / Recetario /
 
 ## Cómo ejecutar
 
