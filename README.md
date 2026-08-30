@@ -7,7 +7,7 @@ Repositorio del grupo. Partir de este esqueleto. No borrar la estructura de `src
 | Nombre | Mail | GitHub |
 |  Franco Tomas Brizuela | francobrizuela03@gmail.com | FranBrizu |
 | Lionel Maximiliano Gegena  | lionel.gegena@gmail.com | Maxgg21 |
-|  |  |  |
+|José Elias Gutierrez|eliasgutierrez9722@gmail.com  | Jose-g-1 |
 |  |  |  |
 
 **Tema elegido:** / Recetario /
